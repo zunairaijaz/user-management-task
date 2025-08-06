@@ -1,0 +1,23 @@
+body {
+	background-color: #f9fafc;
+	font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .ant-modal {
+	padding: 16px;
+	border-radius: 12px;
+	animation: fadeIn 0.3s;
+  }
+  
+  @keyframes fadeIn {
+	from {
+	  opacity: 0;
+	}
+	to {
+	  opacity: 1;
+	}
+  }
+
+  /* .ant-notification {
+	z-index: 9999 !important;
+  } */
